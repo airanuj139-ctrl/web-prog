@@ -1,0 +1,279 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f7fb;
+    color: #333;
+}
+
+h1, h2, h3 {
+    font-family: 'Poppins', 'Inter', sans-serif;
+}
+
+/* Header */
+header {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    background-color: #172554;
+    color: white;
+    padding: 18px 8%;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+.logo {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #2563eb;
+    color: white;
+    font-weight: 700;
+    font-family: 'Poppins', sans-serif;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+header h2 {
+    font-size: 19px;
+    font-weight: 600;
+}
+
+header p {
+    font-size: 13px;
+    color: #c7d2fe;
+}
+
+/* Main Layout */
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 5% 60px;
+}
+
+.page-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.page-heading h1 {
+    font-size: 30px;
+    font-weight: 700;
+    color: #172554;
+    margin-bottom: 8px;
+}
+
+.page-heading p {
+    color: #6b7280;
+}
+
+/* Form Section Cards */
+.form-section {
+    background: white;
+    border-radius: 12px;
+    padding: 30px 30px 35px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.form-section h3 {
+    font-size: 17px;
+    font-weight: 600;
+    color: #2563eb;
+    margin-bottom: 22px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px 25px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.field.full-width {
+    grid-column: 1 / -1;
+}
+
+.field label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #374151;
+}
+
+.field input[type="text"],
+.field input[type="date"],
+.field input[type="email"],
+.field input[type="tel"],
+.field input[type="number"],
+.field input[type="file"],
+.field select,
+.field textarea {
+    font-family: inherit;
+    font-size: 14px;
+    padding: 10px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 7px;
+    background-color: #f9fafb;
+    color: #111827;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+    background-color: white;
+}
+
+.field textarea {
+    resize: vertical;
+}
+
+/* Checkboxes / Radios */
+.choice-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 22px;
+    margin-top: 6px;
+}
+
+.choice-group label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-weight: 400;
+    font-size: 14px;
+    color: #374151;
+    cursor: pointer;
+}
+
+.choice-group input[type="checkbox"],
+.choice-group input[type="radio"] {
+    accent-color: #2563eb;
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+.form-section > .field {
+    margin-bottom: 22px;
+}
+
+.form-section > .field:last-of-type {
+    margin-bottom: 0;
+}
+
+/* Declaration */
+.declaration {
+    margin-top: 10px;
+    padding-top: 18px;
+    border-top: 1px solid #e5e7eb;
+}
+
+.declaration label {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 14px;
+    color: #374151;
+    cursor: pointer;
+}
+
+.declaration input {
+    margin-top: 3px;
+    accent-color: #2563eb;
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+/* Buttons */
+.form-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 10px;
+}
+
+.form-buttons button {
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 12px 28px;
+    border-radius: 7px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.submit-btn {
+    background-color: #2563eb;
+    color: white;
+}
+
+.submit-btn:hover {
+    background-color: #172554;
+    transform: translateY(-2px);
+}
+
+.clear-btn {
+    background-color: white;
+    color: #374151;
+    border: 1px solid #d1d5db !important;
+}
+
+.clear-btn:hover {
+    background-color: #f3f4f6;
+}
+
+/* Footer */
+footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    font-size: 14px;
+}
+
+/* Responsive */
+@media screen and (max-width: 640px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-section {
+        padding: 22px 18px 28px;
+    }
+
+    .form-buttons {
+        flex-direction: column;
+    }
+
+    .form-buttons button {
+        width: 100%;
+    }
+}
